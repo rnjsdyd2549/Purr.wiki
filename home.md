@@ -5,7 +5,7 @@ Team : 12걸지마
 
 ## **Scrum**
 <details><summary>1주차 스크럼</summary>
-
+- [02.08 (화)](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_08_%EC%8A%A4%ED%81%AC%EB%9F%BC)
 </details>
 
 ## **회고**
