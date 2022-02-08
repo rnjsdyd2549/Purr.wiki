@@ -4,9 +4,9 @@
 
 <details>
 <summary>
-스크럼
+1주차 스크럼
 </summary>
 <ul>
-<li>1주차 스크럼</li>
+<li>02/08/Tue</li>
 </ul>
 </details>
