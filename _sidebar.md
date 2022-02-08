@@ -7,6 +7,6 @@
 1주차 스크럼
 </summary>
 <ul>
-<li>02/08/Tue</li>
+<li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/home">02/08/Tue</a></li>
 </ul>
 </details>
