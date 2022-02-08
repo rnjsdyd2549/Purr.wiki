@@ -1,4 +1,4 @@
-<h4>Scrum</h4> :raised_hands: 
+<h4>Scrum:ledger: </h4> 
 <details>
 <summary>
 1주차 스크럼
