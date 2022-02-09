@@ -13,3 +13,4 @@
 
 ## 📚 **Rule**
 - [Commit Convention](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/Commit-Convention) <br/>
+- [Team Rule](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/Team-Rules)
