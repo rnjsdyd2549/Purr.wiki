@@ -12,7 +12,8 @@
 
 </ul>
 </details>
-
+- - -
+<h4>회고 :cry: :<h4>
 - - -
 <h4>Rule :books:<h4>
 
