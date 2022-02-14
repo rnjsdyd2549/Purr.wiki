@@ -12,8 +12,8 @@
 
 </ul>
 </details>
-- - -
-<h4>회고 :cry: <h4>
+
+<h4>회고 :cry: </h4>
 <details>
 <summary>
 1주차 회고
@@ -24,7 +24,7 @@
 </ul>
 </details>
 
-<h4>Rule :books:<h4>
+<h4>Rule :books:</h4>
 
 
 <h6><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/Commit-Convention">Commit Convention</a></h6>
