@@ -22,6 +22,37 @@
 
 </details>
 <br/>
+
+
+<h4>오피스아워 📓 </h4>
+<details>
+<summary>
+AI
+</summary>
+<ul>
+<li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_08_%EC%8A%A4%ED%81%AC%EB%9F%BC">02/08/Tue</a></li>
+</ul>
+</details>
+
+<details>
+<summary>
+FE
+</summary>
+<ul>
+<li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_08_%EC%8A%A4%ED%81%AC%EB%9F%BC">02/08/Tue</a></li>
+</ul>
+</details>
+
+<details>
+<summary>
+BE
+</summary>
+<ul>
+<li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_08_%EC%8A%A4%ED%81%AC%EB%9F%BC">02/08/Tue</a></li>
+</ul>
+</details>
+<br/>
+
 <h4>회고 :cry: </h4>
 <details>
 <summary>
