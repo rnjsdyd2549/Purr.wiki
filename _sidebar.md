@@ -30,7 +30,7 @@
 AI
 </summary>
 <ul>
-<li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_08_%EC%8A%A4%ED%81%AC%EB%9F%BC">02/08/Tue</a></li>
+<li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/%EC%98%A4%ED%94%BC%EC%8A%A4%EC%95%84%EC%9B%8C_AI_02_12_%ED%86%A0">02/12/Sat</a></li>
 </ul>
 </details>
 
