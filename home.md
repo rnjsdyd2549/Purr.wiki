@@ -1,6 +1,7 @@
 # Team : 12있는팀
 
 ## **Docs**
+- [와이어프레임](https://whimsical.com/DBTrfNZ1rU77QrWG4L71co)
 
 
 ## 📒 **Scrum** 
