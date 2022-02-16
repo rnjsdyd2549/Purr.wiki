@@ -2,6 +2,7 @@
 
 ## **Docs**
 - [와이어프레임](https://whimsical.com/DBTrfNZ1rU77QrWG4L71co)
+- 비밀번호 : 푸르댕12
 
 
 ## 📒 **Scrum** 
