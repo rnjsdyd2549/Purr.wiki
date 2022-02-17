@@ -1,6 +1,7 @@
 # Team : 12있는팀
 
 ## **Docs**
+- [기획서](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/%EA%B8%B0%ED%9A%8D%EC%84%9C)
 - [와이어프레임](https://whimsical.com/DBTrfNZ1rU77QrWG4L71co)
 - 비밀번호 : 푸르댕12
 
