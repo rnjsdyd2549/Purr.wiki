@@ -48,6 +48,10 @@ FE
 </summary>
 <ul>
 <li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/%EC%98%A4%ED%94%BC%EC%8A%A4%EC%95%84%EC%9B%8C_FE_02_15_%ED%99%94">02/15/Tue</a></li>
+<li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/%EC%98%A4%ED%94%BC%EC%8A%A4%EC%95%84%EC%9B%8C_FE_02_17_%EB%AA%A9">02/15/Tue</a></li>
+
+
+
 </ul>
 </details>
 
