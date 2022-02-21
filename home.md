@@ -25,6 +25,16 @@
 
 </details>
 
+<details><summary>2주차 스크럼</summary>
+- [02.22 (화)]() <br/>
+- [02.23 (수)]() <br/>
+- [02.24 (목)]() <br/>
+- [02.25 (금)]() <br/>
+- [02.26 (토)]() <br/>
+
+
+</details>
+
 ## :notebook: : 오피스아워
 <details>
 <summary>AI</summary>
