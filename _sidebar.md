@@ -24,6 +24,20 @@
 <li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_19_%EC%8A%A4%ED%81%AC%EB%9F%BC">02/19/Sat</a></li>
 </ul>
 
+</details>
+
+<details>
+<summary>
+3주차 스크럼
+</summary>
+<ul>
+<li><a href="">02/22/Tue</a></li>
+<li><a href="">02/23/Wed</a></li>
+<li><a href="">02/24/Thu</a></li>
+<li><a href="">02/25/Fri</a></li>
+<li><a href="">02/26/Sat</a></li>
+</ul>
+
 
 
 </details>
