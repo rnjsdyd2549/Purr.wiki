@@ -59,7 +59,7 @@
 - [양덕규](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/%EC%96%91%EB%8D%95%EA%B7%9C)<br/>
 - [전예솜](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/%EC%A0%84%EC%98%88%EC%86%9C)<br/>
 - [권용찬](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/%EA%B6%8C%EC%9A%A9%EC%B0%AC)<br/>
-- [양덕규](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/%EC%96%91%EB%8D%95%EA%B7%9C)<br/>
+- [서상훈](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/%EC%84%9C%EC%83%81%ED%9B%88)<br/>
 
 </details>
 
