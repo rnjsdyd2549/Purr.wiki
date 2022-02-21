@@ -88,6 +88,8 @@ BE
 <li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/%EC%B1%84%EC%9C%A4%ED%9D%AC">채윤희</a></li>
 <li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/%EC%A0%84%EC%98%88%EC%86%9C">전예솜</a></li>
 <li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/%EC%96%91%EB%8D%95%EA%B7%9C">양덕규</a></li>
+<li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/%EA%B6%8C%EC%9A%A9%EC%B0%AC">권용찬</a></li>
+<li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/%EC%96%91%EB%8D%95%EA%B7%9C">서상훈</a></li>
 
 
 </ul>
