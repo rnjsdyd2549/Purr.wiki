@@ -56,6 +56,8 @@
 <details><summary>2주차 회고</summary>
 - [남기범](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/%EB%82%A8%EA%B8%B0%EB%B2%94)<br/>
 - [채윤희](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/%EC%B1%84%EC%9C%A4%ED%9D%AC)<br/>
+- [양덕규](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/%EC%96%91%EB%8D%95%EA%B7%9C)<br/>
+
 </details>
 
 
