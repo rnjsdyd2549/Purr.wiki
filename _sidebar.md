@@ -21,8 +21,9 @@
 <li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_16_%EC%8A%A4%ED%81%AC%EB%9F%BC">02/16/Wed</a></li>
 <li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_17_%EC%8A%A4%ED%81%AC%EB%9F%BC">02/17/Thu</a></li>
 <li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_18_%EC%8A%A4%ED%81%AC%EB%9F%BC">02/18/Fri</a></li>
-
+<li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_19_%EC%8A%A4%ED%81%AC%EB%9F%BC">02/18/Fri</a></li>
 </ul>
+
 
 
 </details>
