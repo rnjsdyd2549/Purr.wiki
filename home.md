@@ -25,7 +25,7 @@
 
 </details>
 
-<details><summary>2주차 스크럼</summary>
+<details><summary>3주차 스크럼</summary>
 - [02.22 (화)]() <br/>
 - [02.23 (수)]() <br/>
 - [02.24 (목)]() <br/>
