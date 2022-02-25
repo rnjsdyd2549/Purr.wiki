@@ -29,7 +29,7 @@
 - [02.22 (화)](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_22_%EC%8A%A4%ED%81%AC%EB%9F%BC) <br/>
 - [02.23 (수)](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_23_%EC%8A%A4%ED%81%AC%EB%9F%BC) <br/>
 - [02.24 (목)]() <br/>
-- [02.25 (금)]() <br/>
+- [02.25 (금)](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_25_%EC%8A%A4%ED%81%AC%EB%9F%BC) <br/>
 - [02.26 (토)]() <br/>
 
 
