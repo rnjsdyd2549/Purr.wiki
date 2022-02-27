@@ -78,7 +78,7 @@
 </details>
 
 <details><summary>3주차 회고</summary>
-- [남기범] (https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0-(%EB%82%A8%EA%B8%B0%EB%B2%94))
+- [남기범](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0-(%EB%82%A8%EA%B8%B0%EB%B2%94))
 </details>
 
 
