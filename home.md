@@ -75,8 +75,12 @@
 - [전예솜](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/%EC%A0%84%EC%98%88%EC%86%9C)<br/>
 - [권용찬](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/%EA%B6%8C%EC%9A%A9%EC%B0%AC)<br/>
 - [서상훈](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/%EC%84%9C%EC%83%81%ED%9B%88)<br/>
-
 </details>
+
+<details><summary>3주차 회고</summary>
+- [남기범] (https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0-(%EB%82%A8%EA%B8%B0%EB%B2%94))
+</details>
+
 
 
 ## 📚 **Rule**
