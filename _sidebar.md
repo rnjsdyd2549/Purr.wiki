@@ -19,11 +19,11 @@
 2주차 스크럼
 </summary>
 <ul>
-<li><a href="[https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_15_스크럼](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_15_%EC%8A%A4%ED%81%AC%EB%9F%BC)">02/15/Tue</a></li>
-<li><a href="[https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_16_스크럼](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_16_%EC%8A%A4%ED%81%AC%EB%9F%BC)">02/16/Wed</a></li>
-<li><a href="[https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_17_스크럼](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_17_%EC%8A%A4%ED%81%AC%EB%9F%BC)">02/17/Thu</a></li>
-<li><a href="[https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_18_스크럼](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_18_%EC%8A%A4%ED%81%AC%EB%9F%BC)">02/18/Fri</a></li>
-<li><a href="[https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_19_스크럼](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_19_%EC%8A%A4%ED%81%AC%EB%9F%BC)">02/19/Sat</a></li>
+<li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_15_스크럼">02/15/Tue</a></li>
+<li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_16_스크럼">02/16/Wed</a></li>
+<li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_17_스크럼">02/17/Thu</a></li>
+<li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_18_스크럼">02/18/Fri</a></li>
+<li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_19_스크럼">02/19/Sat</a></li>
 </ul>
 
 </details>
@@ -33,11 +33,11 @@
 3주차 스크럼
 </summary>
 <ul>
-<li><a href="[https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_22_스크럼](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_22_%EC%8A%A4%ED%81%AC%EB%9F%BC)">02/22/Tue</a></li>
-<li><a href="[https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_23_스크럼](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_23_%EC%8A%A4%ED%81%AC%EB%9F%BC)">02/23/Wed</a></li>
-<li><a href="[https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_24_스크럼](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_24_%EC%8A%A4%ED%81%AC%EB%9F%BC)">02/24/Thu</a></li>
-<li><a href="[https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_25_스크럼](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_25_%EC%8A%A4%ED%81%AC%EB%9F%BC)">02/25/Fri</a></li>
-<li><a href="[https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_27_스크럼](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_27_%EC%8A%A4%ED%81%AC%EB%9F%BC)">02/26/Sat</a></li>
+<li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_22_스크럼">02/22/Tue</a></li>
+<li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_23_스크럼">02/23/Wed</a></li>
+<li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_24_스크럼">02/24/Thu</a></li>
+<li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_25_스크럼">02/25/Fri</a></li>
+<li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_27_스크럼">02/26/Sat</a></li>
 </ul>
 
 </details>
