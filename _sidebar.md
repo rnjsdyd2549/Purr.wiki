@@ -7,10 +7,10 @@
 </summary>
 <ul>
 <li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_08_스크럼">02/08/Tue</a></li>
-<li><a href="[https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_09_스크럼](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_09_%EC%8A%A4%ED%81%AC%EB%9F%BC)">02/09/Wed</a></li>
-<li><a href="[https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_10_스크럼](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_10_%EC%8A%A4%ED%81%AC%EB%9F%BC)">02/10/Thu</a></li>
-<li><a href="[https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_11_스크럼](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_11_%EC%8A%A4%ED%81%AC%EB%9F%BC)">02/11/Fri</a></li>
-<li><a href="[https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_12_스크럼](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_12_%EC%8A%A4%ED%81%AC%EB%9F%BC)">02/12/Sat</a></li>
+<li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_09_스크럼">02/09/Wed</a></li>
+<li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_10_스크럼">02/10/Thu</a></li>
+<li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_11_스크럼">02/11/Fri</a></li>
+<li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_12_스크럼">02/12/Sat</a></li>
 </ul>
 
 </details>
