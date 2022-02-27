@@ -80,8 +80,8 @@
 <details><summary>3주차 회고</summary>
 - [남기범](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0-%EB%82%A8%EA%B8%B0%EB%B2%94) <br/>
 - [채윤희](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0-%EC%B1%84%EC%9C%A4%ED%9D%AC) <br/>
-- [양덕규](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0-%EC%B1%84%EC%9C%A4%ED%9D%AC) <br/>
-- [권용찬](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0-%EC%B1%84%EC%9C%A4%ED%9D%AC) <br/>
+- [양덕규](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/3주차-양덕규-회고록) <br/>
+- [권용찬](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/3주차-권용찬-회고) <br/>
 - [서상훈](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/%EC%84%9C%EC%83%81%ED%9B%88-3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0) <br/>
 
 https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/%EC%84%9C%EC%83%81%ED%9B%88-3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0
