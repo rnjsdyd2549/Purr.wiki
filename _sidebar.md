@@ -116,6 +116,7 @@ BE
 <ul>
 
 <li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/3주차-회고-남기범">남기범</a></li>
+<li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/3주차-회고-채윤희">채윤희</a></li>
 
 
 </ul>
