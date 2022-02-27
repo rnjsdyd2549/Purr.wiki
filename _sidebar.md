@@ -118,8 +118,8 @@ BE
 <li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/3주차-회고-남기범">남기범</a></li>
 <li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/3주차-회고-채윤희">채윤희</a></li>
 <li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/3%EC%A3%BC%EC%B0%A8-%EC%96%91%EB%8D%95%EA%B7%9C-%ED%9A%8C%EA%B3%A0%EB%A1%9D">양덕규</a></li>
-<li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/3주차-회고-채윤희">채윤희</a></li>
-<li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/3주차-회고-채윤희">채윤희</a></li>
+<li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/3%EC%A3%BC%EC%B0%A8-%EA%B6%8C%EC%9A%A9%EC%B0%AC-%ED%9A%8C%EA%B3%A0">권용찬</a></li>
+
 <li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/3주차-회고-채윤희">채윤희</a></li>
 
 
