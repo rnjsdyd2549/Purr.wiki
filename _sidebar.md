@@ -137,8 +137,9 @@ BE
 </ul>
 </details>
 
+<br/>
+
 <h4>Rule :books:</h4>
 
 <h6><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/Commit-Convention">Commit Convention</a></h6>
 <h6><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/Team-Rules">Team Rules</a></h6>
-
