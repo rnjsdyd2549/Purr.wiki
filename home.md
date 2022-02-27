@@ -84,9 +84,6 @@
 - [권용찬](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/3주차-권용찬-회고) <br/>
 - [서상훈](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/%EC%84%9C%EC%83%81%ED%9B%88-3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0) <br/>
 
-https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/%EC%84%9C%EC%83%81%ED%9B%88-3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0
-
-
 </details>
 
 
