@@ -115,12 +115,7 @@ BE
 </summary>
 <ul>
 
-<li><a href="[https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/남기범](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/%EB%82%A8%EA%B8%B0%EB%B2%94)">남기범</a></li>
-<li><a href="[https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/채윤희](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/%EC%B1%84%EC%9C%A4%ED%9D%AC)">채윤희</a></li>
-<li><a href="[https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/전예솜](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/%EC%A0%84%EC%98%88%EC%86%9C)">전예솜</a></li>
-<li><a href="[https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/양덕규](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/%EC%96%91%EB%8D%95%EA%B7%9C)">양덕규</a></li>
-<li><a href="[https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/권용찬](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/%EA%B6%8C%EC%9A%A9%EC%B0%AC)">권용찬</a></li>
-<li><a href="[https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/서상훈](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/%EC%84%9C%EC%83%81%ED%9B%88)">서상훈</a></li>
+<li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/3주차-회고-남기범">남기범</a></li>
 
 
 </ul>
