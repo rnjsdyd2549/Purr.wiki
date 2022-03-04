@@ -79,8 +79,9 @@
 <details>
 <summary>Backend</summary>
 - [02.18 (금)](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/%EC%98%A4%ED%94%BC%EC%8A%A4%EC%95%84%EC%9B%8C_BE_02_18_%EA%B8%88) <br/>
-- [02.23 (수)](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/%EC%98%A4%ED%94%BC%EC%8A%A4%EC%95%84%EC%9B%8C_BE_02_23_%EC%88%98)
-- [02.26 (토)](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/%EC%98%A4%ED%94%BC%EC%8A%A4%EC%95%84%EC%9B%8C_BE_02_26_%ED%86%A0)
+- [02.23 (수)](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/%EC%98%A4%ED%94%BC%EC%8A%A4%EC%95%84%EC%9B%8C_BE_02_23_%EC%88%98) <br/>
+- [02.26 (토)](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/%EC%98%A4%ED%94%BC%EC%8A%A4%EC%95%84%EC%9B%8C_BE_02_26_%ED%86%A0) <br/>
+- [03.02 (수)](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/%EC%98%A4%ED%94%BC%EC%8A%A4%EC%95%84%EC%9B%8C_BE_03_02_%EC%88%98) <br/>
 
 
 </details>
