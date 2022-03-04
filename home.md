@@ -36,7 +36,7 @@
 </details>
 
 <details><summary>4주차 스크럼</summary>
-- [03.01 (화)](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_22_%EC%8A%A4%ED%81%AC%EB%9F%BC) <br/>
+- [03.01 (화)](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_03_01_%EC%8A%A4%ED%81%AC%EB%9F%BC) <br/>
 - [03.02 (수)](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_23_%EC%8A%A4%ED%81%AC%EB%9F%BC) <br/>
 - [03.23 (목)](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_24_%EC%8A%A4%ED%81%AC%EB%9F%BC) <br/>
 - [03.04 (금)](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_25_%EC%8A%A4%ED%81%AC%EB%9F%BC) <br/>
