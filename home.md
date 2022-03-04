@@ -70,8 +70,9 @@
 <details>
 <summary>Frontend</summary>
 - [02.15 (화)](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/%EC%98%A4%ED%94%BC%EC%8A%A4%EC%95%84%EC%9B%8C_FE_02_15_%ED%99%94) <br/>
-- [02.17 (목)](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/%EC%98%A4%ED%94%BC%EC%8A%A4%EC%95%84%EC%9B%8C_FE_02_17_%EB%AA%A9)
-- [02.24 (목)](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/%EC%98%A4%ED%94%BC%EC%8A%A4%EC%95%84%EC%9B%8C_FE_02_24_%EB%AA%A9)
+- [02.17 (목)](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/%EC%98%A4%ED%94%BC%EC%8A%A4%EC%95%84%EC%9B%8C_FE_02_17_%EB%AA%A9) <br/>
+- [02.24 (목)](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/%EC%98%A4%ED%94%BC%EC%8A%A4%EC%95%84%EC%9B%8C_FE_02_24_%EB%AA%A9) <br/>
+- [02.28 (월)](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/%EC%98%A4%ED%94%BC%EC%8A%A4%EC%95%84%EC%9B%8C_FE_02_28_%EC%9B%94) <br/>
 
 
 </details>
