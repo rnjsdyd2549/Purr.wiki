@@ -41,7 +41,26 @@
 </ul>
 
 </details>
+<details>
+<summary>
+4주차 스크럼
+</summary>
+<ul>
+<li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_03_01_%EC%8A%A4%ED%81%AC%EB%9F%BC">03/01/Tue</a></li>
+<li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_23_스크럼">02/23/Wed</a></li>
+<li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_24_스크럼">02/24/Thu</a></li>
+<li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_25_스크럼">02/25/Fri</a></li>
+<li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_02_27_스크럼">02/26/Sat</a></li>
+</ul>
+
+</details>
+
+https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_03_01_%EC%8A%A4%ED%81%AC%EB%9F%BC
+
 <br/>
+
+
+
 
 <h4>오피스아워 📓 </h4>
 <details>
@@ -120,10 +139,6 @@ BE
 <li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/3%EC%A3%BC%EC%B0%A8-%EC%96%91%EB%8D%95%EA%B7%9C-%ED%9A%8C%EA%B3%A0%EB%A1%9D">양덕규</a></li>
 <li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/3%EC%A3%BC%EC%B0%A8-%EA%B6%8C%EC%9A%A9%EC%B0%AC-%ED%9A%8C%EA%B3%A0">권용찬</a></li>
 <li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/%EC%84%9C%EC%83%81%ED%9B%88-3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0">서상훈</a></li>
-
-
-
-
 
 </ul>
 </details>
