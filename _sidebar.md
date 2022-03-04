@@ -55,7 +55,6 @@
 
 </details>
 
-https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_03_01_%EC%8A%A4%ED%81%AC%EB%9F%BC
 
 <br/>
 
