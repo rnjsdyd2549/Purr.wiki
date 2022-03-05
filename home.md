@@ -109,6 +109,10 @@
 
 </details>
 
+<details><summary>4주차 회고</summary>
+- [채윤희](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/4%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0-%EC%B1%84%EC%9C%A4%ED%9D%AC) <br/>
+</details>
+
 
 
 
