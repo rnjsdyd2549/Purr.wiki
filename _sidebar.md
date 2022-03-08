@@ -112,6 +112,7 @@ BE
 <li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/오피스아워_BE_02_23_수">02/23/Wed</a></li>
 <li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/오피스아워_BE_02_26_토">02/26/Sat</a></li>
 <li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/%EC%98%A4%ED%94%BC%EC%8A%A4%EC%95%84%EC%9B%8C_BE_03_02_%EC%88%98">03/02/Wed</a></li>
+<li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/%EC%98%A4%ED%94%BC%EC%8A%A4%EC%95%84%EC%9B%8C_BE_03_05_%ED%86%A0">03/05/Sat</a></li>
 
 
 </ul>
