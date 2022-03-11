@@ -48,7 +48,7 @@
 <details><summary>5주차 스크럼</summary>
 - [03.08 (화)](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_03_08_%EC%8A%A4%ED%81%AC%EB%9F%BC) <br/>
 - [03.09 (수)]() <br/>
-- [03.10 (목)]() <br/>
+- [03.10 (목)](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/2022_03_10_%EC%8A%A4%ED%81%AC%EB%9F%BC) <br/>
 - [03.11 (금)]() <br/>
 - [03.12 (토)]() <br/>
 
