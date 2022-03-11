@@ -168,7 +168,7 @@ BE
 </summary>
 <ul>
 
-<li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/3주차-회고-남기범">남기범</a></li>
+<li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/4%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0-%EC%B1%84%EC%9C%A4%ED%9D%AC">채윤희</a></li>
 <li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/3주차-회고-채윤희">채윤희</a></li>
 <li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/%EC%96%91%EB%8D%95%EA%B7%9C-4%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0
 ">양덕규</a></li>
