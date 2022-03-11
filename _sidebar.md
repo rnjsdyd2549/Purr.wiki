@@ -167,14 +167,6 @@ BE
 4주차 회고
 </summary>
 <ul>
-</ul>
-</details>
-
-<details>
-<summary>
-5주차 회고
-</summary>
-<ul>
 
 <li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/3주차-회고-남기범">남기범</a></li>
 <li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/3주차-회고-채윤희">채윤희</a></li>
@@ -183,7 +175,6 @@ BE
 <li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/3%EC%A3%BC%EC%B0%A8-%EA%B6%8C%EC%9A%A9%EC%B0%AC-%ED%9A%8C%EA%B3%A0">권용찬</a></li>
 <li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/%EC%84%9C%EC%83%81%ED%9B%88-3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0">서상훈</a></li>
 <li><a href="https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team12/project-template/-/wikis/%EC%84%9C%EC%83%81%ED%9B%88-3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0">서상훈</a></li>
-
 
 </ul>
 </details>
